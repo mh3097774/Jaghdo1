@@ -1,0 +1,6 @@
+{
+  "name": "جغد",
+  "description": "اپلیکیشن حرفه‌ای آموزش زبان بازی‌محور جغد (JOGHD) با همراهی جوجو",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
